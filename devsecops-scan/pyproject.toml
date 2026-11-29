@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "MIT" }
 authors = [{ name = "Ademola (Hammed) Gbadamosi" }]
-dependencies = ["packaging==26.3"]
+dependencies = ["packaging==26.4"]
 
 [project.optional-dependencies]
 s3 = ["boto3==1.43.118"]
